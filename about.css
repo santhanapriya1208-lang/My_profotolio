@@ -1,0 +1,202 @@
+
+/* =================================
+   GENERAL SETTINGS
+================================= */
+
+:root {
+    --navy: #123B70;
+    --royal: #2563EB;
+    --sky: #38BDF8;
+    --light-blue: #EAF6FF;
+    --pale-blue: #F4FAFF;
+    --white: #FFFFFF;
+    --text: #26364A;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #EAF6FF, #FFFFFF, #DCEEFF);
+    color: var(--text);
+}
+
+/* =================================
+   NAVIGATION
+================================= */
+
+header {
+    background: var(--navy);
+    padding: 22px 6%;
+    box-shadow: 0 3px 12px rgba(18, 59, 112, 0.12);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: var(--white);
+    font-size: 26px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: var(--white);
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: var(--sky);
+}
+
+/* =================================
+   ABOUT LAYOUT
+================================= */
+
+.about-container {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+    padding: 60px 10%;
+}
+
+/* =================================
+   PROFILE PHOTO
+================================= */
+
+.photo-section img {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    border: 6px solid var(--sky);
+    border-radius: 20px;
+    display: block;
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.15);
+}
+
+/* =================================
+   ABOUT CONTENT
+================================= */
+
+.content-section {
+    max-width: 550px;
+}
+
+.tagline {
+    color: var(--royal);
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.content-section h1 {
+    font-size: 48px;
+    color: var(--navy);
+    margin-bottom: 20px;
+}
+
+.content-section h1 span {
+    color: var(--royal);
+}
+
+.content-section h2 {
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.content-section h3 {
+    color: #0284C7;
+    margin-bottom: 20px;
+}
+
+.description {
+    line-height: 1.9;
+    font-size: 16px;
+    color: var(--text);
+}
+
+/* =================================
+   BUTTON
+================================= */
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 28px;
+    background: var(--royal);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--navy);
+    transform: translateY(-3px);
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: var(--navy);
+    color: var(--white);
+}
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+        padding: 40px 20px;
+    }
+
+    .photo-section img {
+        width: 220px;
+        margin: auto;
+    }
+
+    .content-section h1 {
+        font-size: 36px;
+    }
+}

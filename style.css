@@ -1,0 +1,377 @@
+
+/* =================================
+   GENERAL SETTINGS
+================================= */
+
+:root {
+    --navy: #123B70;
+    --royal: #2563EB;
+    --sky: #38BDF8;
+    --light-blue: #EAF6FF;
+    --pale-blue: #F4FAFF;
+    --white: #FFFFFF;
+    --text: #26364A;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #EAF6FF, #FFFFFF, #DCEEFF);
+    color: var(--text);
+    min-height: 100vh;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+body.page-loaded {
+    opacity: 1;
+}
+
+/* =================================
+   NAVIGATION
+================================= */
+
+header {
+    background: var(--navy);
+    padding: 18px 5%;
+    box-shadow: 0 3px 12px rgba(18, 59, 112, 0.15);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: var(--white);
+    font-size: 27px;
+    white-space: nowrap;
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 18px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: var(--white);
+    font-weight: 600;
+    font-size: 15px;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a.active {
+    color: var(--sky);
+}
+
+/* =================================
+   HOME SECTION
+================================= */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 60px 8%;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tagline {
+    color: var(--royal);
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+    animation: blinkText 1s infinite;
+}
+
+@keyframes blinkText {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    color: var(--navy);
+}
+
+.hero h1 span {
+    color: var(--royal);
+}
+
+.hero-content h2 {
+    display: inline-block;
+    border-right: 3px solid var(--sky);
+    padding-right: 5px;
+    animation: cursorBlink 0.7s infinite;
+    color: var(--navy);
+}
+
+@keyframes cursorBlink {
+    50% { border-color: transparent; }
+}
+
+.typing-text {
+    color: #0284C7;
+    font-size: 27px;
+    margin-bottom: 15px;
+    transition: opacity 0.5s ease;
+}
+
+.education {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: var(--navy);
+}
+
+.intro {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+    color: var(--text);
+}
+
+/* =================================
+   BUTTONS
+================================= */
+
+.btn {
+    display: inline-block;
+    background: var(--royal);
+    color: var(--white);
+    padding: 13px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--navy);
+    transform: translateY(-3px);
+}
+
+.quote {
+    color: #0284C7;
+    font-style: italic;
+    margin-top: 25px;
+    line-height: 1.6;
+}
+
+/* =================================
+   PROFILE IMAGE
+================================= */
+
+.profile-photo {
+    width: 330px;
+    height: 420px;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    max-width: 100%;
+}
+
+/* =================================
+   BACK TO TOP
+================================= */
+
+.back-to-top {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    background: var(--royal);
+    color: var(--white);
+    border: none;
+    border-radius: 50%;
+    font-size: 25px;
+    cursor: pointer;
+    z-index: 1000;
+    transition: 0.3s ease;
+}
+
+.back-to-top:hover {
+    background: var(--navy);
+    transform: translateY(-5px);
+}
+
+/* =================================
+   DARK MODE
+================================= */
+
+.theme-toggle {
+    position: fixed;
+    top: 100px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: var(--royal);
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+body.dark-mode {
+    background: #0F172A;
+    color: #E2E8F0;
+}
+
+body.dark-mode header,
+body.dark-mode footer {
+    background: #172554;
+}
+
+body.dark-mode .navbar a {
+    color: white;
+}
+
+body.dark-mode .navbar a.active,
+body.dark-mode .navbar a:hover {
+    color: var(--sky);
+}
+
+body.dark-mode .hero {
+    background: transparent;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode .education,
+body.dark-mode .intro {
+    color: #E2E8F0;
+}
+
+body.dark-mode .quote,
+body.dark-mode .typing-text {
+    color: #7DD3FC;
+}
+
+/* =================================
+   SCROLL REVEAL
+================================= */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =================================
+   PAGE TRANSITIONS
+================================= */
+
+body {
+    transition: opacity 0.4s ease;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .hero-content,
+    .hero-image {
+        width: 100%;
+    }
+
+    .profile-photo {
+        max-width: 100%;
+        height: auto;
+        margin: auto;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .navbar ul {
+        gap: 10px;
+        padding: 0;
+    }
+
+    .navbar ul li a {
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .typing-text {
+        font-size: 21px;
+    }
+
+    .btn {
+        display: inline-block;
+        margin: 8px 4px;
+    }
+
+    .profile-photo {
+        width: 260px;
+        height: auto;
+    }
+}

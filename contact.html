@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | SanthanaPriya</title>
+
+    <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">SanthanaPriya.</h2>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="achievements.html">Achievements</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- Contact Section -->
+    <main class="contact-section">
+
+        <div class="section-heading">
+
+            <p>GET IN TOUCH</p>
+
+            <h1>Let's Connect!</h1>
+
+            <span>
+                Have a question or a job opportunity?
+                I'd love to hear from you.
+            </span>
+
+        </div>
+
+        <div class="contact-container">
+
+            <!-- Contact Information -->
+            <div class="contact-info">
+
+                <h2>Let's Talk</h2>
+
+                <p class="info-description">
+                    Feel free to reach out to me for job opportunities,
+                    collaborations, or professional connections.
+                </p>
+
+                <!-- Email -->
+                <div class="info-item">
+
+                    <div class="info-icon">✉</div>
+
+                    <div>
+                        <h3>Email Address</h3>
+
+                        <a href="mailto:santhanapriya1208@gmail.com">
+                            santhanapriya1208@gmail.com
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- Phone -->
+                <div class="info-item">
+
+                    <div class="info-icon">☎</div>
+
+                    <div>
+                        <h3>Phone Number</h3>
+
+                        <a href="tel:+919843550790">
+                            +91 9843550790
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- Location -->
+                <div class="info-item">
+
+                    <div class="info-icon">⌖</div>
+
+                    <div>
+                        <h3>Location</h3>
+
+                        <p>Chennai, Tamil Nadu, India</p>
+                    </div>
+
+                </div>
+
+                <!-- LinkedIn -->
+                <div class="info-item">
+
+                    <div class="info-icon">in</div>
+
+                    <div>
+                        <h3>LinkedIn</h3>
+
+                        <a href="https://www.linkedin.com/in/santhanapriya-m-2bba1b340/"
+                           target="_blank" rel="noopener noreferrer">
+                            Visit My LinkedIn Profile
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- GitHub -->
+                <div class="info-item">
+
+                    <div class="info-icon">GH</div>
+
+                    <div>
+                        <h3>GitHub</h3>
+
+                        <a href="https://github.com/santhanapriya1208-lang"
+                           target="_blank" rel="noopener noreferrer">
+                            Visit My GitHub Profile
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- Job Availability -->
+                <div class="availability">
+
+                    <span class="status-dot"></span>
+
+                    Open to Job Opportunities
+
+                </div>
+
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form">
+
+                <h2>Send Me a Message</h2>
+
+                <p class="form-description">
+                    Fill out the form below. I'll get back to you soon!
+                </p>
+
+                <form id="contactForm">
+
+                    <label for="name">Your Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        required
+                    >
+
+                    <label for="email">Your Email</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        required
+                    >
+
+                    <label for="subject">Subject</label>
+
+                    <input
+                        type="text"
+                        id="subject"
+                        name="title"
+                        placeholder="Enter the subject"
+                        required
+                    >
+
+                    <label for="message">Your Message</label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        placeholder="Write your message here..."
+                        required
+                    ></textarea>
+
+                    <p id="formMessage" role="status" aria-live="polite"></p>
+
+                    <button type="submit">
+                        Send Message →
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Previous and Home Navigation -->
+    <div class="page-navigation">
+
+        <a href="courses.html" class="nav-box previous">
+
+            <span>← Previous Page</span>
+
+           
+
+        </a>
+
+        <a href="index.html" class="nav-box next">
+
+        
+
+            <strong>Home →</strong>
+
+        </a>
+
+    </div>
+
+    <!-- Success Notification -->
+    <div id="successNotification"
+         class="success-notification"
+         role="status"
+         aria-live="polite">
+
+        ✓ Message sent successfully!
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>© 2026 SanthanaPriya | All Rights Reserved</p>
+
+    </footer>
+
+    <!-- EmailJS Library -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

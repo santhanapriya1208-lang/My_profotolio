@@ -1,0 +1,270 @@
+
+/* =================================
+   GENERAL SETTINGS
+================================= */
+
+:root {
+    --navy: #123B70;
+    --royal: #2563EB;
+    --sky: #38BDF8;
+    --light-blue: #EAF6FF;
+    --pale-blue: #F4FAFF;
+    --white: #FFFFFF;
+    --text: #26364A;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #EAF6FF, #FFFFFF, #DCEEFF);
+    color: var(--text);
+}
+
+/* =================================
+   NAVIGATION
+================================= */
+
+header {
+    background: var(--navy);
+    padding: 20px 8%;
+    box-shadow: 0 3px 15px rgba(18, 59, 112, 0.12);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: var(--white);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--white);
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: var(--sky);
+}
+
+/* =================================
+   EDUCATION SECTION
+================================= */
+
+.education-section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.education-section h1 {
+    font-size: 38px;
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #64748B;
+    margin-bottom: 40px;
+    font-size: 17px;
+}
+
+/* =================================
+   EDUCATION CARDS
+================================= */
+
+.education-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.education-card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(37, 99, 235, 0.10);
+    border-bottom: 5px solid var(--sky);
+    transition: 0.3s;
+}
+
+.education-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.18);
+}
+
+.icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.education-card h2 {
+    color: var(--royal);
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.education-card h3 {
+    color: #0284C7;
+    margin-bottom: 18px;
+}
+
+.education-card p {
+    color: #475569;
+    margin: 10px 0;
+    font-size: 15px;
+}
+
+/* =================================
+   PREVIOUS & NEXT NAVIGATION
+================================= */
+
+.page-navigation {
+    max-width: 1100px;
+    width: 90%;
+    margin: 45px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 25px;
+}
+
+.nav-box {
+    width: 220px;
+    min-height: 85px;
+    padding: 16px 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 7px;
+    background: var(--white);
+    border: 2px solid #BFDBFE;
+    border-radius: 14px;
+    text-decoration: none;
+    color: var(--navy);
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.10);
+    transition: all 0.3s ease;
+}
+
+.nav-box span {
+    font-size: 13px;
+    color: #0284C7;
+    font-weight: 600;
+}
+
+.nav-box strong {
+    font-size: 18px;
+    color: var(--navy);
+}
+
+.nav-box.previous {
+    text-align: left;
+    align-items: flex-start;
+}
+
+.nav-box.next {
+    margin-left: auto;
+    text-align: right;
+    align-items: flex-end;
+}
+
+.nav-box:hover {
+    background: var(--royal);
+    border-color: var(--royal);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(37, 99, 235, 0.22);
+}
+
+.nav-box:hover span,
+.nav-box:hover strong {
+    color: var(--white);
+}
+
+/* =================================
+   BACK BUTTON
+================================= */
+
+.back-btn {
+    display: inline-block;
+    margin-top: 40px;
+    padding: 12px 28px;
+    background: var(--royal);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: var(--navy);
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    background: var(--navy);
+    text-align: center;
+    padding: 20px;
+    color: var(--white);
+    margin-top: 30px;
+}
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .education-container {
+        grid-template-columns: 1fr;
+    }
+
+    .education-section h1 {
+        font-size: 30px;
+    }
+
+    .page-navigation {
+        gap: 12px;
+    }
+
+    .nav-box {
+        width: 50%;
+        min-height: 75px;
+        padding: 12px;
+    }
+
+    .nav-box strong {
+        font-size: 15px;
+    }
+}
